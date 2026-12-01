@@ -5,6 +5,7 @@ Daily news from CCTV.
 ## History
 
 <!-- INSERT -->
+- [20261130](./news/20261130.md) ([Word](./news/20261130.docx))
 - [20261129](./news/20261129.md) ([Word](./news/20261129.docx))
 - [20261128](./news/20261128.md) ([Word](./news/20261128.docx))
 - [20261127](./news/20261127.md) ([Word](./news/20261127.docx))
